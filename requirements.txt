@@ -1,0 +1,7 @@
+openai>=1.40.0
+google-generativeai>=0.3.0
+gradio>=4.0.0
+python-docx
+pandas
+requests
+markdown
